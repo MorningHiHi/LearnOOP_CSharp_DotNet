@@ -1,0 +1,14 @@
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/bin/Debug/net8.0/OOP_withDotnet
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/bin/Debug/net8.0/OOP_withDotnet.deps.json
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/bin/Debug/net8.0/OOP_withDotnet.runtimeconfig.json
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/bin/Debug/net8.0/OOP_withDotnet.dll
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/bin/Debug/net8.0/OOP_withDotnet.pdb
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/OOP_withDotnet.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/OOP_withDotnet.AssemblyInfoInputs.cache
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/OOP_withDotnet.AssemblyInfo.cs
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/OOP_withDotnet.csproj.CoreCompileInputs.cache
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/OOP_withDotnet.dll
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/refint/OOP_withDotnet.dll
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/OOP_withDotnet.pdb
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/OOP_withDotnet.genruntimeconfig.cache
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/ref/OOP_withDotnet.dll
