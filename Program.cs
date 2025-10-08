@@ -1,4 +1,6 @@
 ﻿
+using OOP_withDotnet.NhaHang;
+
 namespace OOP_withDotnet
 {
     internal class Program
@@ -10,23 +12,37 @@ namespace OOP_withDotnet
             // Car toyota = new("Vios", "toyota");
             // Console.WriteLine("Hello world !");
 
-            NhanVien sang = new NhanVienThoiVu("sang", 30000, 10); //tính đa hình
-            Console.WriteLine($"{sang.TinhLuong()}, {sang}");
+            // NhanVien sang = new NhanVienThoiVu("sang", 30000, 10); //tính đa hình
+            // Console.WriteLine($"{sang.TinhLuong()}, {sang}");
 
-            List<NhanVien> nhanViens = new List<NhanVien>();
-            Console.Write("nhập vào dộ dài danh sách");
-            int n = int.Parse(Console.ReadLine()!);
-            for (int i = 0; i < n; i++)
-            {
-                String ten = Console.ReadLine()!;
-                NhanVien newBie = new NhanVienChinhThuc(ten, int.Parse(Console.ReadLine()!));
-                nhanViens.Add(newBie);
-            }
-            //nhanViens.ToString();
-            foreach (var item in nhanViens)
-            {
-                Console.WriteLine($"{item.hoTen} , {item.TinhLuong()} VND");
-            }
+            // List<NhanVien> nhanViens = new List<NhanVien>();
+            // Console.Write("nhập vào dộ dài danh sách");
+            // int n = int.Parse(Console.ReadLine()!);
+            // for (int i = 0; i < n; i++)
+            // {
+            //     String ten = Console.ReadLine()!;
+            //     NhanVien newBie = new NhanVienChinhThuc(ten, int.Parse(Console.ReadLine()!));
+            //     nhanViens.Add(newBie);
+            // }
+            // //nhanViens.ToString();
+            // foreach (var item in nhanViens)
+            // {
+            //     Console.WriteLine($"{item.hoTen} , {item.TinhLuong()} VND");
+            // }
+
+
+            GioHang gioHang = new GioHang();
+            MonThucDon myTom = new MonAn();
+            MonThucDon cafe = new DoUong();
+            MonThucDon pho = new MonAn();
+            DoUong redBull = new DoUong();//tại sao khai báo redbull là MonThucDon lại không thể dùng PhanTramGiamGia
+            redBull.PhanTramGiamGia = 20;
+            gioHang.ThemMon(myTom);
+            gioHang.ThemMon(cafe);
+            gioHang.ThemMon(pho);
+            gioHang.ThemMon(redBull);
+            Console.WriteLine($"gia tien la : {gioHang.TinhTongTien()}");
+            
         }
     }
     
