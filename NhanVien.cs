@@ -6,7 +6,7 @@ abstract class NhanVien
     {
         this.hoTen = hoten;
     }
-    private String _hoTen;
+    private String? _hoTen;
     public String hoTen
     {
         set
@@ -15,7 +15,7 @@ abstract class NhanVien
         }
         get
         {
-            return _hoTen;
+            return _hoTen!;
         }
     }
     public abstract int TinhLuong();

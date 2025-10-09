@@ -7,7 +7,7 @@ namespace OOP_withDotnet
     {
         static void Main(String[] args)
         {
-            //hai cách viết khác nhau nhưng đều tạo ra được đối tượng 
+            // //hai cách viết khác nhau nhưng đều tạo ra được đối tượng 
             // Car audi = new Car("A8", "audi");
             // Car toyota = new("Vios", "toyota");
             // Console.WriteLine("Hello world !");
@@ -31,18 +31,27 @@ namespace OOP_withDotnet
             // }
 
 
-            GioHang gioHang = new GioHang();
-            MonThucDon myTom = new MonAn();
-            MonThucDon cafe = new DoUong();
-            MonThucDon pho = new MonAn();
-            DoUong redBull = new DoUong();//tại sao khai báo redbull là MonThucDon lại không thể dùng PhanTramGiamGia
-            redBull.PhanTramGiamGia = 20;
-            gioHang.ThemMon(myTom);
-            gioHang.ThemMon(cafe);
-            gioHang.ThemMon(pho);
-            gioHang.ThemMon(redBull);
-            Console.WriteLine($"gia tien la : {gioHang.TinhTongTien()}");
-            
+            // GioHang gioHang = new GioHang();
+            // MonAn myTom = new MonAn("my tom", 100,["tinh bột ", "màu thực phẩm"] );
+            // myTom.gia(200);
+            // MonThucDon cafe = new DoUong();
+            // MonThucDon pho = new MonAn();
+            // DoUong redBull = new DoUong();//tại sao khai báo redbull là MonThucDon lại không thể dùng PhanTramGiamGia
+            // redBull.PhanTramGiamGia = 20;
+            // gioHang.ThemMon(myTom);
+            // gioHang.ThemMon(cafe);
+            // gioHang.ThemMon(pho);
+            // gioHang.ThemMon(redBull);
+            // Console.WriteLine($"gia tien la : {gioHang.TinhTongTien()}");
+            //
+            EmailNotifier emailNotifier = new EmailNotifier();
+            SmsNotifier smsNotifier = new SmsNotifier();
+            PushNotifier pushNotifier = new PushNotifier();
+
+            List<INotifier> notifiers = new List<INotifier> { emailNotifier, smsNotifier, pushNotifier };
+            var notificationService = new NotificationService(notifiers);
+
+            notificationService.SendNotificationToAll("Your order has been shipped!");
         }
     }
     

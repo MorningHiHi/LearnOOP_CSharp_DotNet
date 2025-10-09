@@ -12,3 +12,4 @@
 /Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/OOP_withDotnet.pdb
 /Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/OOP_withDotnet.genruntimeconfig.cache
 /Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/ref/OOP_withDotnet.dll
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/OOP_withDotnet/obj/Debug/net8.0/OOP_withDotnet.sourcelink.json

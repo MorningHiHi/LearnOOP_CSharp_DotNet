@@ -33,13 +33,19 @@ namespace OOP_withDotnet
             get
             {
                 if (_isLuxury)
-                    return $"{_branch} is luxury";
+                    return $"{_branch} - luxury edition";
                 else
                     return _branch;
             }
             set
             {
-                _branch = value;
+                if (String.IsNullOrEmpty(value))
+                {
+                    Console.WriteLine("you ENTER NOTHING");
+                    _branch = "default value";
+                }
+                    
+                else _branch = value;
             }
         }
     }
