@@ -43,15 +43,28 @@ namespace OOP_withDotnet
             // gioHang.ThemMon(pho);
             // gioHang.ThemMon(redBull);
             // Console.WriteLine($"gia tien la : {gioHang.TinhTongTien()}");
-            //
-            EmailNotifier emailNotifier = new EmailNotifier();
-            SmsNotifier smsNotifier = new SmsNotifier();
-            PushNotifier pushNotifier = new PushNotifier();
 
-            List<INotifier> notifiers = new List<INotifier> { emailNotifier, smsNotifier, pushNotifier };
-            var notificationService = new NotificationService(notifiers);
 
-            notificationService.SendNotificationToAll("Your order has been shipped!");
+            // //
+            // EmailNotifier emailNotifier = new EmailNotifier();
+            // SmsNotifier smsNotifier = new SmsNotifier();
+            // PushNotifier pushNotifier = new PushNotifier();
+
+            // List<INotifier> notifiers = new List<INotifier> { emailNotifier, smsNotifier, pushNotifier };
+            // var notificationService = new NotificationService(notifiers);
+
+            // notificationService.SendNotificationToAll("Your order has been shipped!");
+
+            ////
+            BookList books = new BookList();
+            books.InputDefault();
+            //books.InputList();
+            //books.SortListByTitile();
+            books.SortMultilple();
+            books.ShowList2();
+            //books.ShowList();
+            Console.ReadLine();
+
         }
     }
     
